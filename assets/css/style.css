@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ================= FONTES ================= */
+
+@font-face {
+    font-family: 'MonumentExtended-Ultrabold';
+    src: url('../fonts/MonumentExtended-Ultrabold.otf') format('truetype');
+}
+
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ================= BASE ================= */
+
+body {
+    background-color: #ffffff;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: 'Exo2', sans-serif;
+}
+
+.container {
+    font-family: inherit;
+}
+
+hr {
+    margin: 20px;
+}
+
+/* ================= TIPOGRAFIA ================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+#banner a {
+    font-family: 'MonumentExtended-Ultrabold';
+}
+
+/* ================= HEADER ================= */
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    font-size: 15px;
+}
+
+header img {
+    width: 200px;
+}
+
+.campoHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 30px;
+}
+
+/* ================= NAVEGAÇÃO ================= */
+
+.navegacao {
+    background-color: black;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.ul-nav {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+.ul-nav li {
+    padding: 5px;
+    margin: 5px;
+}
+
+.ul-nav a {
+    text-decoration: none;
+    color: white;
+}
+
+/* ================= BANNER ================= */
+
+#banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    background-image: url("../img/bannerEditado1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    color: rgba(245, 222, 179, 0);
+    -webkit-text-stroke: 1px;
+    -webkit-text-stroke-color: white;
+
+    font-size: 20px;
+}
+
+#banner img {
+    width: 60%;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.quadradoPreto {
+    background-color: #0000007c;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.apresentacao h2 {
+    margin: 30px;
+}
+
+/* ================= BOTÕES ================= */
+
+.btn {
+    border: 2px solid #ffffff;
+    background-color: rgba(0, rgb(71, 146, 71), 0, 1);
+    padding: 10px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    -webkit-text-stroke-width: 0;
+    -webkit-text-stroke-color: #000000;
+
+    background-color: #ffffff;
+    color: black;
+
+    opacity: 0.8;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* ================= SEÇÕES ================= */
+
+section {
+    min-height: 100vh;
+    
+    overflow: hidden;
+}
+
+.secao-blue {
+    background-color: #383d31;
+    color: #dee2da;
+}
+
+.secao-white{
+    background-color: #dee2da;
+    color: #383d31;
+    background-image: url("../img/linhas.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.espacamentoMargin {
+    display: flex;
+    flex-direction: row;
+    width: 70%;
+    margin: 55px auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.juntar {
+    width: 400px;
+    font-size: 20px;
+}
+
+.imagem {
+    height: 400px;
+    margin: 0 20px;
+    border-radius: 20px;
+}
+
+.flex{
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+}
+.flex img{
+    
+    width: 400px;
+    height: 400px;
+    border: 1px solid black;
+    margin: 0 20px 0 0;
+    border-radius: 20px;
+}
+.cards-partes{
+    display: flex;
+    flex-direction: column;
+    background-color: #6a6d65;
+    width: 400px;
+    height: 400px;
+    border-radius: 20px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:  #dee2da;
+    background-color: #383d31;
+    margin-top: auto;
+    height: 300px;
+}
